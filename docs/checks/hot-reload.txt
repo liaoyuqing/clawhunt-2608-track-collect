@@ -1,0 +1,6 @@
+﻿before dictionary change: 400 unknown_event
+refresh interval for this run: 1.0 seconds (production default 300)
+after dictionary change: 200
+delay until accepted: 0.45 seconds
+store confirmation: checkout_started 86c1812a-4d6b-4abb-8382-d3e1d625f184
+AC4 RESULT: PASS

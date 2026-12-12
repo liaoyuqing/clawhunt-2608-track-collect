@@ -1,0 +1,33 @@
+﻿============================= test session starts =============================
+collecting ... collected 28 items
+
+tests\test_track_collect.py::test_unknown_event_rejected_and_counted PASSED [  3%]
+tests\test_track_collect.py::test_reject_stats_aggregates PASSED         [  7%]
+tests\test_track_collect.py::test_disabled_event_reason PASSED           [ 10%]
+tests\test_track_collect.py::test_deprecated_still_accepted PASSED       [ 14%]
+tests\test_track_collect.py::test_unknown_prop_dropped PASSED            [ 17%]
+tests\test_track_collect.py::test_prop_type_error_drops_event PASSED     [ 21%]
+tests\test_track_collect.py::test_missing_required_prop_rejected PASSED  [ 25%]
+tests\test_track_collect.py::test_phone_replaced PASSED                  [ 28%]
+tests\test_track_collect.py::test_nested_redacted PASSED                 [ 32%]
+tests\test_track_collect.py::test_license_and_email PASSED               [ 35%]
+tests\test_track_collect.py::test_substring_phone_redacted PASSED        [ 39%]
+tests\test_track_collect.py::test_number_not_false_positive PASSED       [ 42%]
+tests\test_track_collect.py::test_ten_digit_not_redacted PASSED          [ 46%]
+tests\test_track_collect.py::test_integer_phone_is_redacted PASSED       [ 50%]
+tests\test_track_dict_hot_reload.py::test_new_event_accepted_within_window PASSED [ 53%]
+tests\test_track_dict_hot_reload.py::test_pubsub_invalidates_immediately PASSED [ 57%]
+tests\test_track_dict_hot_reload.py::test_refresh_does_not_error_inflight PASSED [ 60%]
+tests\test_track_dict_hot_reload.py::test_snapshot_swap_is_atomic PASSED [ 64%]
+tests\test_track_dict_hot_reload.py::test_redis_down_uses_local_snapshot PASSED [ 67%]
+tests\test_track_dict_hot_reload.py::test_reload_endpoint_forces_refresh PASSED [ 71%]
+tests\test_track_dict_hot_reload.py::test_reload_endpoint_hidden_in_prod PASSED [ 75%]
+tests\test_track_ratelimit.py::test_exactly_300_passes_and_301st_rejected PASSED [ 78%]
+tests\test_track_ratelimit.py::test_301st_rejected_with_retry_after PASSED [ 82%]
+tests\test_track_ratelimit.py::test_anon_limit_across_ips PASSED         [ 85%]
+tests\test_track_ratelimit.py::test_contact_id_limit PASSED              [ 89%]
+tests\test_track_ratelimit.py::test_retry_after_takes_max PASSED         [ 92%]
+tests\test_track_ratelimit.py::test_bucket_refills_after_window PASSED   [ 96%]
+tests\test_track_ratelimit.py::test_ratelimited_request_not_stored_and_not_counted PASSED [100%]
+
+======================= 28 passed in 119.34s (0:01:59) ========================

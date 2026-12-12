@@ -1,0 +1,7 @@
+﻿first 3 requests: [200, 200, 200]
+4th request: 429
+Retry-After header: 19
+body: {'accepted': False, 'error': 'rate_limited', 'dimension': 'anon', 'limit': 3, 'window_s': 60, 'retry_after': 19}
+same anon id from another IP: 429 rate_limited
+stored events: 3
+AC3 RESULT: PASS

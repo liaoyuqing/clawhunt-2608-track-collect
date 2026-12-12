@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+
+# Local review material, not part of the deliverable repository.
+/problem.json
+/REQUIREMENT.md
+/session-id.txt
+/REVIEW.md
+/BLOCKER.md
+/evidence/
+/DELIVERY.md

@@ -1,0 +1,11 @@
+﻿unknown_event response 1: 400 {'accepted': False, 'error': 'unknown_event', 'event': 'unknown_event', 'detail': 'event is not in the active dictionary'}
+unknown_event response 2: 400 {'accepted': False, 'error': 'unknown_event', 'event': 'unknown_event', 'detail': 'event is not in the active dictionary'}
+disabled_event response: 400 disabled_event
+type error response: 400 invalid_prop_type
+valid page_view response: 200 True
+rows in track_event: ['page_view']
+rows in track_reject_stats:
+  2026-12-12 disabled_event disabled_event count=1
+  2026-12-12 page_view invalid_prop_type count=1
+  2026-12-12 unknown_event unknown_event count=2
+AC1 RESULT: PASS

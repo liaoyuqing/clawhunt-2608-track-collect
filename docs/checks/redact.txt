@@ -1,0 +1,5 @@
+﻿member_signup response: 200 {'accepted': True, 'event_id': '7388004b-4d45-4242-981b-ef3d293d9519', 'event': 'member_signup', 'deprecated': False, 'dropped_fields': [], 'redacted': {'total': 4, 'phone': 2, 'id_card': 1, 'email': 1}}
+stored props: {'email': '{{EMAIL}}', 'phone': '{{PHONE}}', 'contact': {'phone': '{{PHONE}}'}, 'id_card': '{{ID}}'}
+props_redacted counter: 4
+short numeric value response: 200 True
+AC2 RESULT: PASS
